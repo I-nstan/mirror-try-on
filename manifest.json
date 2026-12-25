@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Mirror Try-On",
+  "version": "1.0.0",
+  "description": "Try garments on before you buy, powered by Pollinations.",
+  "permissions": ["activeTab"],
+  "content_scripts": [{
+    "matches": ["https://*/*"],
+    "js": ["content.js"]
+  }]
+}
